@@ -1,6 +1,6 @@
 import pandas as pd
 
-# 1. Data Dummy (dibuat realistis seperti toko aksesoris HP)
+# 1. Data Dummy (toko aksesoris HP)
 data_orders = {
     "order_id": ["ORD001", "ORD002", "ORD003", "ORD004", "ORD005", "ORD006", "ORD007"],
     "sku": ["CAS-FAST", "CAS-FAST", "HEADSET-BT", "CASING-PRO", "HEADSET-BT", "CAS-FAST", "CASING-PRO"],
@@ -39,7 +39,7 @@ rekap_sku["bep_roas_riil"] = ((rekap_sku["omzet_bersih"] / rekap_sku["laba_bersi
 # Urutkan dari laba terbesar ke terkecil
 rekap_sku = rekap_sku.sort_values(by="laba_bersih", ascending=False)
 
-# 6. Ubah nama kolom agar ramah dibaca klien
+# 6. Ubah nama kolom agar ramah
 rekap_sku = rekap_sku.rename(columns={
     "sku": "SKU",
     "qty": "Qty Terjual",
