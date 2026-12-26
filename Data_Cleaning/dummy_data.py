@@ -39,7 +39,7 @@ rekap_sku["bep_roas_riil"] = ((rekap_sku["omzet_bersih"] / rekap_sku["laba_bersi
 # Urutkan dari laba terbesar ke terkecil
 rekap_sku = rekap_sku.sort_values(by="laba_bersih", ascending=False)
 
-# 6. Ubah nama kolom agar ramah
+# 6. Ubah nama kolom agar mudah dimengerti
 rekap_sku = rekap_sku.rename(columns={
     "sku": "SKU",
     "qty": "Qty Terjual",
